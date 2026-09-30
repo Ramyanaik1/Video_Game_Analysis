@@ -74,7 +74,7 @@ global copies sold, with regional sales figures in millions of units.
 ## How to Run
 
 ```bash
-git clone https://github.com/shsarv/Data-Analytics-Projects-in-python.git
+git clone https://github.com/Ramyanaik1/Data-Analytics-Projects-in-python.git
 cd Data-Analytics-Projects-in-python/video-game-sales-analysis
 pip install -r requirements.txt
 jupyter notebook "Video Game Sales Analysis.ipynb"
