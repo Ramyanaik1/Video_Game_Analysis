@@ -12,14 +12,14 @@ becomes a top-selling **"hit"** based on features known at release time.
 - **16,291 cleaned records** analyzed after dropping incomplete rows
 - **Sales peaked in 2008**, near the height of the PS2 / Wii / Xbox 360 generation
 - **Action** is the best-selling genre; the **PS2** is the best-selling platform
-- **Nintendo** holds 9 of the all-time top 10 best-selling titles
-- **RandomForestClassifier**: 70% accuracy predicting "hit" games (top 25% by global sales) from Platform, Genre, Publisher, and Year
+- **Nintendo** holds all of the all-time top 10 best-selling titles
+- **RandomForestClassifier**: finds 66% of "hit" games (top 25% by global sales) with 44% precision, an exploratory result. Its 70% accuracy is below the 75% from always predicting "not a hit"
 - **Publisher** is the strongest predictor of hit status (45.6% feature importance), ahead of Platform, Genre, and Year
 
 ## Project Structure
 
 ```
-video-game-sales-analysis/
+Video_Game_Analysis/
 ├── Video Game Sales Analysis.ipynb   # main notebook: wrangling → EDA → modeling
 ├── Video Game Sales Analysis.pdf     # exported PDF of the notebook
 ├── data/
@@ -68,14 +68,16 @@ global copies sold, with regional sales figures in millions of units.
 | Cleaned records | 16,291 |
 | Hit threshold (75th percentile) | 0.48M units |
 | Model accuracy | 0.70 |
+| Accuracy if always predicting "not a hit" | 0.75 |
+| Hit precision | 0.44 |
 | Hit recall | 0.66 |
 | Top predictor | Publisher (45.6% importance) |
 
 ## How to Run
 
 ```bash
-git clone https://github.com/Ramyanaik1/Data-Analytics-Projects-in-python.git
-cd Data-Analytics-Projects-in-python/video-game-sales-analysis
+git clone https://github.com/Ramyanaik1/Video_Game_Analysis.git
+cd Video_Game_Analysis
 pip install -r requirements.txt
 jupyter notebook "Video Game Sales Analysis.ipynb"
 ```
